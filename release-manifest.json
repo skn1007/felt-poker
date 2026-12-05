@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "name": "assets/index-ChQmTahN.css",
+      "bytes": 49760,
+      "sha256": "5570f23a4fd2792d4b50c4c5213a3e874d1349e327c6b0b60b23ec30c930dbb1"
+    },
+    {
+      "name": "assets/index-DuQ3rQA2.js",
+      "bytes": 274152,
+      "sha256": "457c65e6c15681c28dd955ffe2996187998056344e0f765c2960996955953516"
+    },
+    {
+      "name": "assets/offline-lQaCV26d.js",
+      "bytes": 38388,
+      "sha256": "15ab1b15a12aa8c3df98a05606750063060de793a086212f89034b6185853812"
+    },
+    {
+      "name": "index.html",
+      "bytes": 1015,
+      "sha256": "62b9cef88b3350402c80c55089b472516671515bc0be027e0dbcb77607912097"
+    }
+  ]
+}
