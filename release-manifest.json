@@ -19,6 +19,11 @@
       "name": "index.html",
       "bytes": 1015,
       "sha256": "a3c392afbe877939655af5b689b1293a1066dfb3912a7ceebf4668cd710189e9"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES.txt",
+      "bytes": 5494,
+      "sha256": "7d42c22ec591ecd53e48ee80197d5b65d69f2d38fa5659cc5f32536125b47051"
     }
   ]
 }
