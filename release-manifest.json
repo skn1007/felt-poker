@@ -1,29 +1,29 @@
 {
   "files": [
     {
+      "name": "assets/index-B_yxKfkS.js",
+      "bytes": 353267,
+      "sha256": "d32693b65e05eb01df792d5b6a40cd5239ac5ff7a3f568748badbe4d6817261f"
+    },
+    {
       "name": "assets/index-DkRWyk_B.css",
       "bytes": 69259,
       "sha256": "fac7298338724d17d3759ed7792acc22013ff9dbfe898ec48293d0e7f7bf1140"
     },
     {
-      "name": "assets/index-ivRd1dHv.js",
-      "bytes": 326343,
-      "sha256": "c6d871b8d0b755f751b6beb682b389c44093550809257be3edbb16ca56236c85"
-    },
-    {
-      "name": "assets/offline-BD57yQ1F.js",
+      "name": "assets/offline-DhtdKIlT.js",
       "bytes": 66503,
-      "sha256": "493f28a33408b26952f85e8e33fdd1cd1cd5c5764e4464b91ab25c702c2f81e6"
+      "sha256": "af8c170e058030a7f9011cdfbb702357e2cb5864abec5ddc8a45c9ab3857329b"
     },
     {
       "name": "index.html",
       "bytes": 1015,
-      "sha256": "8c75ffa30be8657687e16f8a3bbf269a210ee54e23f51aa496df0ca4c280df1f"
+      "sha256": "9fe1dc144c5d2d8158c72443583edc408a326d09d4082adab1cecd886bbca54c"
     },
     {
       "name": "THIRD-PARTY-NOTICES.txt",
-      "bytes": 5494,
-      "sha256": "7d42c22ec591ecd53e48ee80197d5b65d69f2d38fa5659cc5f32536125b47051"
+      "bytes": 6436,
+      "sha256": "2a934a8b3058d22ad312cf4df2a837b11a24660834fae3249c4a6477edcca5d0"
     }
   ]
 }

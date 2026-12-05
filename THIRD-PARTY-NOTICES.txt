@@ -122,3 +122,22 @@ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
 LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+----------------------------------------
+
+Card sound recordings: Kenney - Casino Audio
+License: Creative Commons CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Original collection and license declaration: https://kenney.nl/assets/casino-audio
+Download mirror: https://cc0-sounds.exi.software/download/kenney_casinoaudio/
+
+Audio/cardSlide1.ogg - used for card dealing
+SHA-256: 006cf9822d15d7063f8899e56041f41646df30adb6fbd8b974ee5d5420012690
+Audio/cardPlace1.ogg - used for community-card reveal
+SHA-256: d8f26c33a665dcbdcc6f632f6050bc9dd548feb0d4942d4547615926d3926810
+
+Modified for Felt: mixed to mono, resampled to 22050 Hz PCM16, silence trimmed,
+short edge fades applied, and peak levels matched. Encoded inside the application
+bundle for local decoding without external requests. Other game effects remain
+procedurally synthesized. The downloaded archive and unused recordings are not
+part of the public release.
