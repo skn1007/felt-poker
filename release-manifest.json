@@ -11,9 +11,9 @@
       "sha256": "1607a0385f1bc3bfa7dda20bcc92ba404fad447efa50dcd9da96dbf62bf6b63e"
     },
     {
-      "name": "assets/index-B02j68nF.js",
-      "bytes": 375015,
-      "sha256": "61bf71e0de964684ce9994c57f8c8a6f9407dc7877d87cc2bb624c133049906d"
+      "name": "assets/index-Bj5GYSR9.js",
+      "bytes": 379396,
+      "sha256": "60130baf0c9b107f192599a84b7700230fc0486fe6f28e2fded61d0a9dc5726f"
     },
     {
       "name": "assets/index-OsIrE5gp.css",
@@ -26,9 +26,9 @@
       "sha256": "20ab93c2d9670615f3983e7fc67d2f65997dc5f03b8f5b14c89cd46b28e3e032"
     },
     {
-      "name": "assets/offline-BddM63Vb.js",
-      "bytes": 45797,
-      "sha256": "79a2d76d90b61b26210eb6400886cc52c3bdf10825f9b64c3e34700c565bb988"
+      "name": "assets/offline-DwLfSkQN.js",
+      "bytes": 45843,
+      "sha256": "8836034599bc0df4c6bb043ff0049e63916f62e74d408918620644db7eabed30"
     },
     {
       "name": "assets/royal-CKTEd5DU.png",
@@ -42,23 +42,23 @@
     },
     {
       "name": "downloads/felt-host-macos-arm64.zip",
-      "bytes": 44358865,
-      "sha256": "a0bb96dd3db0f787fad7288aeae0548c23ecaf9c002fe056b0bc8043ac6cc017"
+      "bytes": 44360476,
+      "sha256": "67db55aa35342e8c2f51e99266b26f68b1f4c4ab3460293a100451a0457f0cbe"
     },
     {
       "name": "downloads/felt-host-macos-x64.zip",
-      "bytes": 45713410,
-      "sha256": "11996b33fba71c41f2cc989f53d4ef688a9014244ce47a301e470c36cc5df0b6"
+      "bytes": 45715021,
+      "sha256": "8a5fbebd329df4f9ded42c56a2c1e717be3e50dd5351bff4bdc944fdb9c082e1"
     },
     {
       "name": "downloads/felt-host-windows-x64.zip",
-      "bytes": 40013325,
-      "sha256": "52cbea1c8734d62a57af48ab6064880ce692769d2cc0bece75b91f26e51fffb2"
+      "bytes": 40014936,
+      "sha256": "fdd94d8edc93fa5dcab765ee5b4fd17b705955a17b02e0cb227cb739e2acb9a9"
     },
     {
       "name": "index.html",
       "bytes": 1015,
-      "sha256": "fe7802f3f63845521de5b0c7b93594635c68e7ee5ecd6b7c47aaf1c3aa56992b"
+      "sha256": "c8f674ba4fee2abd62d315ee44acbb811c6482aded15bd51682e215371e5bcdd"
     },
     {
       "name": "THIRD-PARTY-NOTICES.txt",
