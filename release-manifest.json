@@ -11,14 +11,14 @@
       "sha256": "1607a0385f1bc3bfa7dda20bcc92ba404fad447efa50dcd9da96dbf62bf6b63e"
     },
     {
-      "name": "assets/index-BUbVNnUe.css",
-      "bytes": 114925,
-      "sha256": "f5f7bd45e78fec0be5d6ded0e0cee78d991522b08518e672964985120ccec5b7"
+      "name": "assets/index-B02j68nF.js",
+      "bytes": 375015,
+      "sha256": "61bf71e0de964684ce9994c57f8c8a6f9407dc7877d87cc2bb624c133049906d"
     },
     {
-      "name": "assets/index-WScPT-kn.js",
-      "bytes": 370878,
-      "sha256": "88003ec551a1988748be6893ebb44700b4accb782a3317d1d03f6bc71b85814c"
+      "name": "assets/index-OsIrE5gp.css",
+      "bytes": 116032,
+      "sha256": "20cfc99323b0d274c5962c9f12b50bf65cb04e89860d9d41c80832fee17c6e61"
     },
     {
       "name": "assets/midnight-DqL835vR.png",
@@ -26,9 +26,9 @@
       "sha256": "20ab93c2d9670615f3983e7fc67d2f65997dc5f03b8f5b14c89cd46b28e3e032"
     },
     {
-      "name": "assets/offline-DHUgb54i.js",
+      "name": "assets/offline-BddM63Vb.js",
       "bytes": 45797,
-      "sha256": "d2acf20bb280294c8988da7351c36a5f8587630f8948551be57a4397e4868319"
+      "sha256": "79a2d76d90b61b26210eb6400886cc52c3bdf10825f9b64c3e34700c565bb988"
     },
     {
       "name": "assets/royal-CKTEd5DU.png",
@@ -41,9 +41,24 @@
       "sha256": "8160433901a25bb09aa3f062540e3d9ebd048219e0f19fd06a6499a9d154ceb0"
     },
     {
+      "name": "downloads/felt-host-macos-arm64.zip",
+      "bytes": 44358865,
+      "sha256": "a0bb96dd3db0f787fad7288aeae0548c23ecaf9c002fe056b0bc8043ac6cc017"
+    },
+    {
+      "name": "downloads/felt-host-macos-x64.zip",
+      "bytes": 45713410,
+      "sha256": "11996b33fba71c41f2cc989f53d4ef688a9014244ce47a301e470c36cc5df0b6"
+    },
+    {
+      "name": "downloads/felt-host-windows-x64.zip",
+      "bytes": 40013325,
+      "sha256": "52cbea1c8734d62a57af48ab6064880ce692769d2cc0bece75b91f26e51fffb2"
+    },
+    {
       "name": "index.html",
       "bytes": 1015,
-      "sha256": "99a999412f233fc88a2f8e1d9f81e30528e76df38e7f5af3b812ea83b81f88f2"
+      "sha256": "fe7802f3f63845521de5b0c7b93594635c68e7ee5ecd6b7c47aaf1c3aa56992b"
     },
     {
       "name": "THIRD-PARTY-NOTICES.txt",
