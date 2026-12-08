@@ -11,14 +11,14 @@
       "sha256": "1607a0385f1bc3bfa7dda20bcc92ba404fad447efa50dcd9da96dbf62bf6b63e"
     },
     {
-      "name": "assets/index-BDL_gQiO.js",
-      "bytes": 377727,
-      "sha256": "432d53c6f8a39f639443960f53509393ba0490eb1bda794d0bfcfabc9437a7c2"
+      "name": "assets/index-BRb15-i-.js",
+      "bytes": 377823,
+      "sha256": "fd0d2ca5714304567f98d1e201b50f4be9784222edd7ab82d19b5527fa4323e3"
     },
     {
-      "name": "assets/index-DlnTMUZf.css",
-      "bytes": 122212,
-      "sha256": "8049aef1c339f3f3b8e68dc36de8bd8bb83b63709e86bdfee77314cc6daed727"
+      "name": "assets/index-BuW65ug2.css",
+      "bytes": 130240,
+      "sha256": "8a4e390e4b469fed5ed4928a78c7633e9a69bf211f15ef8505323e82f5508f52"
     },
     {
       "name": "assets/midnight-DqL835vR.png",
@@ -26,9 +26,9 @@
       "sha256": "20ab93c2d9670615f3983e7fc67d2f65997dc5f03b8f5b14c89cd46b28e3e032"
     },
     {
-      "name": "assets/offline-DFMJalrs.js",
+      "name": "assets/offline-JCC8IE0Q.js",
       "bytes": 45905,
-      "sha256": "86db5fe8a1571fb6d16ffb82903d7fd45acce9768ca82a845ef5337d40bb917b"
+      "sha256": "96d0602d83b8b61889f2d1671eb23ffcfbaa6acc4f2f53347239c6fc8f474b1e"
     },
     {
       "name": "assets/royal-CKTEd5DU.png",
@@ -42,23 +42,23 @@
     },
     {
       "name": "downloads/felt-host-macos-arm64.zip",
-      "bytes": 44361016,
-      "sha256": "4d76385d0fca8255d8cb9ad400f1db2954b04f20dd9a8afd870bf03d0b93e14f"
+      "bytes": 44362446,
+      "sha256": "4cea691ae457bf53d1f96f83bcd7ad883617cc3fc0e01f3daec48e5db3508d36"
     },
     {
       "name": "downloads/felt-host-macos-x64.zip",
-      "bytes": 45715561,
-      "sha256": "c6b4abd5cb956f217200b21bee32e277d5367de6f226d8421e5808e551ec193c"
+      "bytes": 45716991,
+      "sha256": "51f2917d419ae13d736a3d1d71fc8853eddbab03d4c920987e5554819921b0c2"
     },
     {
       "name": "downloads/felt-host-windows-x64.zip",
-      "bytes": 40015476,
-      "sha256": "7e0d7c69394967127abc8ce5c9748ed0106ea4643afcdcc9269d32581bdbf916"
+      "bytes": 40016906,
+      "sha256": "006832845327df45b5b573956b08100959f110874b641f91f4a903297a012f2d"
     },
     {
       "name": "index.html",
       "bytes": 1015,
-      "sha256": "5bc526742e4112815982643307c6c5c35e6cc5a710556ac3c1830994446dd1a4"
+      "sha256": "a0ae3fba26e61d06003bee59842c0ee12723a3cc4468614f85645a83f08f7320"
     },
     {
       "name": "THIRD-PARTY-NOTICES.txt",
